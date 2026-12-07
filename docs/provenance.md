@@ -43,3 +43,12 @@ being root-module-only, and about repo-authored `ThirdParty/*.BUILD` overlays co
 repo's own code" for the direct-reference check, came from applying the plan against the live
 `MODULE.bazel` files in LinearAlgebra, Logging, Memory, Numericals, Parallel, Profiler, random,
 Serialization, Solvers, Vectorization and Graph, not from the plan document itself.
+
+## Enum constant naming (2026-12-07)
+
+`rules/cpp-coding.md` now asks for `UPPER_CASE` enum constants instead of `snake_case`. This is
+the repository owner's decision for every KhwarizmiAnalytix repository, recorded here as policy
+rather than adapted from an upstream file. At the time of the change most repositories already
+used `UPPER_CASE` (DateTime, Instruments, Market, Numericals, most of Solvers and
+ParallelCommunicator), while Scalars' `.clang-tidy` required `lower_case`; the repositories'
+`.clang-tidy` files are being aligned to `readability-identifier-naming` `UPPER_CASE` separately.
