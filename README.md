@@ -85,7 +85,7 @@ ai-engineering install --project ../LinearAlgebra --profile LinearAlgebra --dry-
 ai-engineering install --project ../LinearAlgebra --profile LinearAlgebra
 ```
 
-This explicitly copies guidance into a single project. It is separate from the recommended shared-package workflow. `--entrypoints` appends a managed reference to `CLAUDE.md` and `AGENTS.md`; `--force` updates managed copies and backs up local modifications. Checkout wrappers under `scripts/` remain compatible.
+This explicitly copies guidance into a single project. It is separate from the recommended shared-package workflow. `--entrypoints` appends a managed reference to `CLAUDE.md` and `AGENTS.md`; `--force` updates managed copies and backs up local modifications. Checkout wrappers under `Scripts/` remain compatible.
 
 User-level setup does not remove copies created by the older installer. When migrating, review the target project's `.ai-engineering-managed.json` and remove only obsolete generated entries after checking for local edits. Preserve the project's own instructions.
 
@@ -96,7 +96,7 @@ The `plugins/` and `.claude-plugin/marketplace.json` assets provide an alternati
 ```sh
 python3 -m pip install -e .
 python3 -m unittest discover -s tests -v
-python3 scripts/validate.py
+python3 Scripts/validate.py
 python3 -m pip install build
 python3 -m build
 ```

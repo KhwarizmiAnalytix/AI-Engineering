@@ -4,8 +4,10 @@ on:
   pull_request:
 jobs:
   validate:
-    runs-on: ubuntu-latest
+    # Python 3.9 has no setup-python build for Ubuntu 26.04.
+    runs-on: ${{ matrix.python == '3.9' && 'ubuntu-24.04' || 'ubuntu-latest' }}
     strategy:
+      fail-fast: false
       matrix:
         python: ['3.9', '3.12', '3.14']
     steps:
@@ -14,7 +16,7 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
       - run: python -m pip install .
-      - run: python scripts/validate.py
+      - run: python Scripts/validate.py
       - run: python -m unittest discover -s tests -v
       - name: Check installed package outside checkout
         working-directory: /tmp
