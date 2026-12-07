@@ -43,3 +43,21 @@ being root-module-only, and about repo-authored `ThirdParty/*.BUILD` overlays co
 repo's own code" for the direct-reference check, came from applying the plan against the live
 `MODULE.bazel` files in LinearAlgebra, Logging, Memory, Numericals, Parallel, Profiler, random,
 Serialization, Solvers, Vectorization and Graph, not from the plan document itself.
+
+## Performance guidance for implementing agents (2026-12-07)
+
+Added `rules/performance.md` and `skills/efficient-cpp/SKILL.md`, then narrowed both to three topics: vectorization, git submodules, and Profiler. PyTorch `aten/src/ATen/cpu/vec` and Eigen `Eigen/src/Core/arch` are the vectorization ceiling. Third-party code is a git submodule under the target's existing `ThirdParty/` or `third_party/` directory. Profiler stays on its default `PROFILER_BACKEND=KINETO` and attributes scopes; the target's benchmark median CPU time, with instrumentation off, is the accept number (ratio under 0.95 improved, above 1.05 regressed). The manuals were not copied.
+
+`PROFILER_BACKEND` defaults to `KINETO` in the local Profiler `cmake/ProfilerOptions.cmake`. The rule tells a timed build to leave scope instrumentation off and to treat a hotspot table as attribution.
+
+The Numericals profile was taken from the local `Numericals/CLAUDE.md`: namespace `numericals`, `NUMERICALS_*` exports, `include/` layout, tests under `Testing/Cxx/`, automatic differentiation limited to `docs/aad.md`, and CMake summary colons at column 24. It was not re-checked against the public GitHub page. Solvers, LinearAlgebra, Memory, Parallel, and Scalars now list the new skill and rule. Logging does not. The numerical plugin carries a byte-identical copy of the skill. Live editor discovery of the new skill registration is unverified until `ai-engineering setup --user` is run again.
+
+## Pre-commit verification requirement (2026-12-07)
+
+Added to `rules/testing.md` and `rules/build.md` at the user's explicit request:
+before committing code, the complete configured lint suite, the affected build
+with configured static-analysis tools enabled, and required tests must pass for
+the staged code. Missing tools, skipped checks, and existing failures block the
+commit. This is a user-requested policy, not a claim about existing upstream
+repository enforcement. The workspace agent contract carries the same rule;
+this documentation change does not install a Git hook.

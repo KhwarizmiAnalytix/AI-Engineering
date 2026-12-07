@@ -53,6 +53,18 @@ class SharedPackageTests(unittest.TestCase):
         self.assertIn('ai-engineering skill cmake-package', output)
         self.assertEqual(set(self.project.rglob('*')), before)
 
+    def test_numericals_context_loads_performance_guidance(self):
+        project = self.root / 'Numericals'
+        project.mkdir()
+        output = catalog.context(project)
+        self.assertIn('Profile: Numericals', output)
+        self.assertIn('# Performance', output)
+        self.assertIn('ai-engineering skill efficient-cpp', output)
+        body = catalog.skill('efficient-cpp')
+        self.assertIn('aten/src/ATen/cpu/vec', body)
+        self.assertIn('git submodule', body)
+        self.assertIn('PROFILER_BACKEND', body)
+
     def test_unknown_repository_gets_baseline_without_guessed_profile(self):
         unknown = self.root / 'Other'
         unknown.mkdir()

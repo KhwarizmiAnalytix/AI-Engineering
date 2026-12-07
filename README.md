@@ -45,6 +45,7 @@ The discovery locations follow the official [Claude rules](https://code.claude.c
 ai-engineering context --project ../Logging
 ai-engineering context --project ../renamed-checkout --profile LinearAlgebra
 ai-engineering skill project-build
+ai-engineering skill efficient-cpp
 ai-engineering list-profiles
 ai-engineering list-skills
 python3 -m ai_engineering --help

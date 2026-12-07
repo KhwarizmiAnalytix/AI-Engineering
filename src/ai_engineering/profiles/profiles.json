@@ -5,6 +5,7 @@
     "layout": "include/",
     "skills": [
       "solvers",
+      "efficient-cpp",
       "numerical-validation",
       "new-test",
       "benchmarking",
@@ -13,6 +14,7 @@
     ],
     "rules": [
       "cpp-coding",
+      "performance",
       "builders",
       "build",
       "testing",
@@ -28,6 +30,7 @@
     "layout": "include/ and src/",
     "skills": [
       "linear-algebra",
+      "efficient-cpp",
       "numerical-validation",
       "gpu-kernels",
       "benchmarking",
@@ -37,6 +40,7 @@
     ],
     "rules": [
       "cpp-coding",
+      "performance",
       "builders",
       "build",
       "testing",
@@ -52,6 +56,7 @@
     "layout": "include/",
     "skills": [
       "memory-allocator",
+      "efficient-cpp",
       "gpu-kernels",
       "benchmarking",
       "new-test",
@@ -60,6 +65,7 @@
     ],
     "rules": [
       "cpp-coding",
+      "performance",
       "builders",
       "build",
       "testing",
@@ -75,6 +81,7 @@
     "layout": "include/ and src/",
     "skills": [
       "parallel-concurrency",
+      "efficient-cpp",
       "benchmarking",
       "new-test",
       "project-build",
@@ -82,6 +89,7 @@
     ],
     "rules": [
       "cpp-coding",
+      "performance",
       "builders",
       "build",
       "testing",
@@ -119,6 +127,7 @@
     "layout": "verify repository",
     "skills": [
       "scalars-simd",
+      "efficient-cpp",
       "numerical-validation",
       "benchmarking",
       "new-test",
@@ -127,6 +136,34 @@
     ],
     "rules": [
       "cpp-coding",
+      "performance",
+      "builders",
+      "build",
+      "testing",
+      "dependencies",
+      "portability",
+      "documentation",
+      "python"
+    ]
+  },
+  "Numericals": {
+    "namespace": "numericals",
+    "exports": "NUMERICALS_*",
+    "layout": "include/",
+    "skills": [
+      "efficient-cpp",
+      "benchmarking",
+      "numerical-validation",
+      "memory-allocator",
+      "scalars-simd",
+      "new-test",
+      "project-build",
+      "clang-tidy",
+      "session-checklist"
+    ],
+    "rules": [
+      "cpp-coding",
+      "performance",
       "builders",
       "build",
       "testing",
