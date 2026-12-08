@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: Copyright (c) 2025-2026 XSigma
+# SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0 OR LicenseRef-Commercial
+
 """Dev-mode wrapper so `python Scripts/install.py ...` keeps working from a checkout
 without installing the package. Prefer `pip install .` and the `ai-engineering install`
 console command outside this repo."""

@@ -122,3 +122,14 @@ Before the first publication, a PyPI account owner must register a [pending Trus
 After registration, push the workflow to GitHub and publish the matching release, or run `gh workflow run publish.yml --repo KhwarizmiAnalytix/AI-Engineering`. No API token is needed with Trusted Publishing. See the [official setup guide](https://docs.pypi.org/trusted-publishers/creating-a-project-through-oidc/).
 
 After a successful upload, verify public installation in a fresh environment with `python3 -m pip install --index-url https://pypi.org/simple ai-enegennr` and `ai-engineering --version`.
+
+## License
+
+<!-- license:begin (managed by lint-tool license) -->
+Dual licensed:
+
+- **Free for noncommercial use**, including research, study and academic work, under [PolyForm-Noncommercial-1.0.0](LICENSE).
+- **Commercial use requires a commercial licence** from XSigma: <licensing@xsigma.co.uk>.
+
+Third-party material keeps its own licence.
+<!-- license:end -->

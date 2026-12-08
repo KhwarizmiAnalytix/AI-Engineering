@@ -8,8 +8,9 @@ version = "0.2.0"
 description = "Package-owned engineering rules and skills with user-level Claude Code and Cursor integrations."
 readme = "README.md"
 requires-python = ">=3.9"
-authors = [{ name = "KhwarizmiAnalytix" }]
+authors = [{ name = "XSigma" }]
 keywords = ["ai", "claude", "cursor", "rules", "skills", "cpp"]
+license = "PolyForm-Noncommercial-1.0.0 OR LicenseRef-Commercial"
 
 [project.urls]
 Source = "https://github.com/KhwarizmiAnalytix/AI-Engineering"
