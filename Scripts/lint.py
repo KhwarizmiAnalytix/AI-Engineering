@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run the shared Logging lint policy (checks configuration before linting)."""
+"""Run the shared linting policy (checks configuration before linting)."""
 
 import argparse
 import subprocess
