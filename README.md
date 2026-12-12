@@ -1,12 +1,17 @@
 # AI-Engineering
 
+[![CI](https://github.com/KhwarizmiAnalytix/AI-Engineering/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/KhwarizmiAnalytix/AI-Engineering/actions/workflows/validate.yml)
+[![PyPI](https://img.shields.io/pypi/v/ai-enegennr.svg)](https://pypi.org/project/ai-enegennr/)
+[![Python versions](https://img.shields.io/pypi/pyversions/ai-enegennr.svg)](https://pypi.org/project/ai-enegennr/)
+[![License: noncommercial or commercial](https://img.shields.io/badge/license-noncommercial%20%2F%20commercial-blue.svg)](LICENSE)
+
+[Quick start](#install-once) · [Documentation](docs) · [Issues](https://github.com/KhwarizmiAnalytix/AI-Engineering/issues)
+
 Install shared engineering rules and skills as a Python tool, then register it once for Claude Code and Cursor across your local projects. Full guidance stays inside the installed package. Projects need no generated `CLAUDE.md`, `.claude/`, `.cursor/`, or skill copies for this workflow.
 
 The PyPI distribution is named `ai-enegennr`; its command is `ai-engineering`. Python 3.9 or newer is required. The package has no runtime dependencies.
 
 ## Install once
-
-Once the first release has been published to PyPI:
 
 ```sh
 pip install ai-enegennr
@@ -16,7 +21,7 @@ ai-engineering setup --user
 
 For an isolated command available across projects, use `pipx install ai-enegennr` instead of `pip install ai-enegennr`. Keep the command available on the PATH used by your editor and agent. Installing into a project-only virtual environment makes the command available only while that environment is active.
 
-For development before a PyPI release, install from the checkout with `python3 -m pip install .`, or from Git after these changes are pushed:
+For development, install from a checkout with `python3 -m pip install .`, or from Git:
 
 ```sh
 python3 -m pip install git+https://github.com/KhwarizmiAnalytix/AI-Engineering.git
@@ -122,6 +127,11 @@ Before the first publication, a PyPI account owner must register a [pending Trus
 After registration, push the workflow to GitHub and publish the matching release, or run `gh workflow run publish.yml --repo KhwarizmiAnalytix/AI-Engineering`. No API token is needed with Trusted Publishing. See the [official setup guide](https://docs.pypi.org/trusted-publishers/creating-a-project-through-oidc/).
 
 After a successful upload, verify public installation in a fresh environment with `python3 -m pip install --index-url https://pypi.org/simple ai-enegennr` and `ai-engineering --version`.
+
+## Related projects
+
+- [lint-tool](https://github.com/KhwarizmiAnalytix/lint-tool): linting adapters for lintrunner
+- [coverage-tool](https://github.com/KhwarizmiAnalytix/coverage-tool): C++ coverage reports
 
 ## License
 
