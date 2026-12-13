@@ -58,7 +58,7 @@ python3 -m ai_engineering --help
 
 `context` and `skill` print guidance without writing files. Context finds the repository root from a nested directory using `.git`, `pyproject.toml`, or a known profile directory name. It selects a profile by root directory name, ignoring case. Unrecognized repositories receive baseline conventions and the skill catalog without a guessed project profile. Use `--profile` for renamed checkouts or worktrees.
 
-Profiles describe repository context and select relevant skills; they do not override local instructions. User instructions, project-local guidance, and the actual public API take precedence over shared defaults. Only load skills relevant to the task.
+Profiles describe repository context and select relevant skills; they do not override local instructions. User instructions and the actual public API take precedence over shared defaults. Project-local guidance normally takes precedence, except that the Khwarizmi Analytix Git workflow rule overrides conflicting project-local Git instructions. Only load skills relevant to the task.
 
 ## Update or remove
 

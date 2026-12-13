@@ -1,5 +1,6 @@
-#!/usr/bin/env python3
 """Run the shared linting policy (checks configuration before linting)."""
+
+from __future__ import annotations
 
 import argparse
 import subprocess
@@ -9,7 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def main(argv=None):
+def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__, allow_abbrev=False)
     parser.add_argument("--init", action="store_true")
     parser.add_argument("--all-files", action="store_true")

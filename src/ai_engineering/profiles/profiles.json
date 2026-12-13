@@ -13,6 +13,7 @@
       "session-checklist"
     ],
     "rules": [
+      "git-workflow",
       "cpp-coding",
       "performance",
       "builders",
@@ -39,6 +40,7 @@
       "session-checklist"
     ],
     "rules": [
+      "git-workflow",
       "cpp-coding",
       "performance",
       "builders",
@@ -64,6 +66,7 @@
       "session-checklist"
     ],
     "rules": [
+      "git-workflow",
       "cpp-coding",
       "performance",
       "builders",
@@ -88,6 +91,7 @@
       "session-checklist"
     ],
     "rules": [
+      "git-workflow",
       "cpp-coding",
       "performance",
       "builders",
@@ -111,6 +115,7 @@
       "session-checklist"
     ],
     "rules": [
+      "git-workflow",
       "cpp-coding",
       "builders",
       "build",
@@ -135,6 +140,7 @@
       "session-checklist"
     ],
     "rules": [
+      "git-workflow",
       "cpp-coding",
       "performance",
       "builders",
@@ -162,6 +168,7 @@
       "session-checklist"
     ],
     "rules": [
+      "git-workflow",
       "cpp-coding",
       "performance",
       "builders",

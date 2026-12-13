@@ -61,3 +61,13 @@ the staged code. Missing tools, skipped checks, and existing failures block the
 commit. This is a user-requested policy, not a claim about existing upstream
 repository enforcement. The workspace agent contract carries the same rule;
 this documentation change does not install a Git hook.
+
+## Khwarizmi Analytix Git workflow (2026-12-12)
+
+Added an organization-wide policy to `rules/git-workflow.md` and included it in
+every project profile. It sets `main` as the default working branch, prohibits
+automatic branch creation or switching, and requires explicit user authorization
+for branch creation, commits and pushes. The rule takes precedence over
+conflicting project-level Git guidance. Context, setup and legacy installation
+loaders document that precedence. This is a user-requested policy, not a claim
+about upstream repository enforcement.
