@@ -52,6 +52,10 @@ Added `rules/performance.md` and `skills/efficient-cpp/SKILL.md`, then narrowed 
 
 The Numericals profile was taken from the local `Numericals/CLAUDE.md`: namespace `numericals`, `NUMERICALS_*` exports, `include/` layout, tests under `Testing/Cxx/`, automatic differentiation limited to `docs/aad.md`, and CMake summary colons at column 24. It was not re-checked against the public GitHub page. Solvers, LinearAlgebra, Memory, Parallel, and Scalars now list the new skill and rule. Logging does not. The numerical plugin carries a byte-identical copy of the skill. Live editor discovery of the new skill registration is unverified until `ai-engineering setup --user` is run again.
 
+## Assessment report requirement (2026-12-16)
+
+Added to `rules/documentation.md` at the user's request: reviews, design exercises, audits, and other assessments must produce a Markdown report in the corresponding repository's `docs/` directory. Reports should capture scope, evidence, findings or conclusions, and recommendations or disposition as relevant, and remain separate from implementation changes unless source edits are requested. This is a user-requested shared policy, not a claim about existing repository practice.
+
 ## Pre-commit verification requirement (2026-12-07)
 
 Added to `rules/testing.md` and `rules/build.md` at the user's explicit request:

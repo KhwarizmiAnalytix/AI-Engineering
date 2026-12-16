@@ -2,4 +2,6 @@
 
 - Describe observable contracts, ownership, thread safety, numerical limitations, complexity and backend availability.
 - Update README/API docs when behavior changes. Do not promise performance or support not measured or tested.
-- Prefer concise changes near existing documentation. Do not create separate status documents unless requested.
+- For every review, design exercise, audit, or other assessment, save the results as a Markdown report in the corresponding repository's `docs/` directory, creating the directory if needed. Use a descriptive filename and include scope, evidence, findings or conclusions, and recommendations or disposition as relevant.
+- Keep assessment reports separate from implementation changes; do not modify the assessed source code unless requested.
+- Prefer concise changes near existing documentation. Do not create separate status documents for routine implementation work unless requested.
