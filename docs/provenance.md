@@ -44,6 +44,15 @@ repo's own code" for the direct-reference check, came from applying the plan aga
 `MODULE.bazel` files in LinearAlgebra, Logging, Memory, Numericals, Parallel, Profiler, random,
 Serialization, Solvers, Vectorization and Graph, not from the plan document itself.
 
+## Enum constant naming (2026-12-07)
+
+`rules/cpp-coding.md` now asks for `UPPER_CASE` enum constants instead of `snake_case`. This is
+the repository owner's decision for every KhwarizmiAnalytix repository, recorded here as policy
+rather than adapted from an upstream file. At the time of the change most repositories already
+used `UPPER_CASE` (DateTime, Instruments, Market, Numericals, most of Solvers and
+ParallelCommunicator), while Scalars' `.clang-tidy` required `lower_case`; the repositories'
+`.clang-tidy` files are being aligned to `readability-identifier-naming` `UPPER_CASE` separately.
+
 ## Performance guidance for implementing agents (2026-12-07)
 
 Added `rules/performance.md` and `skills/efficient-cpp/SKILL.md`, then narrowed both to three topics: vectorization, git submodules, and Profiler. PyTorch `aten/src/ATen/cpu/vec` and Eigen `Eigen/src/Core/arch` are the vectorization ceiling. Third-party code is a git submodule under the target's existing `ThirdParty/` or `third_party/` directory. Profiler stays on its default `PROFILER_BACKEND=KINETO` and attributes scopes; the target's benchmark median CPU time, with instrumentation off, is the accept number (ratio under 0.95 improved, above 1.05 regressed). The manuals were not copied.
