@@ -75,3 +75,12 @@ for branch creation, commits and pushes. The rule takes precedence over
 conflicting project-level Git guidance. Context, setup and legacy installation
 loaders document that precedence. This is a user-requested policy, not a claim
 about upstream repository enforcement.
+
+## Data layout rule (2026-12-20)
+
+Added `rules/data-layout.md` at the user's explicit request and listed it in every profile:
+CSV, TSV and JSON data files belong in the top-level `data/` directory beside `include/`.
+Test fixtures, reference values and golden files stay under `Testing/` and are never moved to
+`data/`; tool configuration and build outputs are also exempt. This is
+a user-requested policy, not a convention verified in the upstream repositories. Applied in
+the local Instruments checkout by moving `docs/instrument-fields.csv` to `data/`.

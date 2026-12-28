@@ -20,6 +20,7 @@
       "build",
       "testing",
       "dependencies",
+      "data-layout",
       "portability",
       "documentation",
       "python"
@@ -47,6 +48,7 @@
       "build",
       "testing",
       "dependencies",
+      "data-layout",
       "portability",
       "documentation",
       "python"
@@ -73,6 +75,7 @@
       "build",
       "testing",
       "dependencies",
+      "data-layout",
       "portability",
       "documentation",
       "python"
@@ -98,6 +101,7 @@
       "build",
       "testing",
       "dependencies",
+      "data-layout",
       "portability",
       "documentation",
       "python"
@@ -121,6 +125,7 @@
       "build",
       "testing",
       "dependencies",
+      "data-layout",
       "portability",
       "documentation",
       "python"
@@ -147,6 +152,7 @@
       "build",
       "testing",
       "dependencies",
+      "data-layout",
       "portability",
       "documentation",
       "python"
@@ -175,6 +181,7 @@
       "build",
       "testing",
       "dependencies",
+      "data-layout",
       "portability",
       "documentation",
       "python"
