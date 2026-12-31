@@ -93,3 +93,20 @@ Test fixtures, reference values and golden files stay under `Testing/` and are n
 `data/`; tool configuration and build outputs are also exempt. This is
 a user-requested policy, not a convention verified in the upstream repositories. Applied in
 the local Instruments checkout by moving `docs/instrument-fields.csv` to `data/`.
+
+## Declaration and implementation file names (2026-12-30)
+
+`rules/cpp-coding.md` now requires a function declared in `xxx.h` to be implemented in `xxx.cpp`
+(or `xxx.cu`), except templates and `inline` or `constexpr` functions, which stay in the header.
+This is the repository owner's decision for every project, recorded here as policy rather than
+adapted from an upstream file. The prompting case was `market::forecasting_curve::aggregate`,
+declared in `forecasting_curve.h` and implemented in `overnight_rate.cpp`. Existing code was not
+audited for this rule.
+
+## Separate valuation and AAD functions (2026-12-30)
+
+`rules/cpp-coding.md` now requires, unless explicitly requested otherwise, that a differentiable
+function `xxx` has an equivalent `xxx_aad` and that valuation and AAD are not mixed. This is the
+repository owner's decision for every project, recorded here as policy rather than adapted from an
+upstream file. The prompting case was `market::overnight_query`, which carried the adjoint buffer
+and seed of `market::forecasting_curve::aggregate`. Existing code was not audited for this rule.
