@@ -110,3 +110,10 @@ function `xxx` has an equivalent `xxx_aad` and that valuation and AAD are not mi
 repository owner's decision for every project, recorded here as policy rather than adapted from an
 upstream file. The prompting case was `market::overnight_query`, which carried the adjoint buffer
 and seed of `market::forecasting_curve::aggregate`. Existing code was not audited for this rule.
+
+## Document answers to questions (2027-01-01)
+
+`rules/documentation.md` now requires the answer to a user's question to be saved as Markdown under
+`docs/` as well as given in the chat, updating an existing document on the same topic. This is the
+repository owner's decision for every project and agent, recorded here as policy rather than
+adapted from an upstream file.
